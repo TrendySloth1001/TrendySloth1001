@@ -48,7 +48,7 @@ The full résumé lives there: experience, projects, a gallery of app screens, s
 <!-- stats:start -->
 | Last 12 months | Active days | Public commits | Private work | Pull requests | Longest streak | Busiest day |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| **6,500** contributions | 333 of 368 | 2,570 | 3,861 | 23 | 121 days | 224 on 2 Oct 2026 |
+| **6,513** contributions | 333 of 368 | 2,570 | 3,874 | 23 | 121 days | 224 on 2 Oct 2026 |
 
-<sub>By year: 2026: 6,439 · 2025: 440 · 2024: 99 · 2023: 3. Updated 2026-12-16.</sub>
+<sub>By year: 2026: 6,452 · 2025: 440 · 2024: 99 · 2023: 3. Updated 2026-12-16.</sub>
 <!-- stats:end -->
